@@ -1,3 +1,4 @@
-# My Homepage
-Welcome to my blog!
-This is my GitHub site.
+---
+title: Welcome to my blog!
+---
+Hi! This is my first blog!
